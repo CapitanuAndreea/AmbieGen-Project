@@ -1,5 +1,5 @@
 
-ga = {"pop_size": 100, "n_gen": 100, "mut_rate": 0.4, "cross_rate": 0.9, "test_suite_size": 10}
+ga = {"pop_size": 20, "n_gen": 10, "mut_rate": 0.4, "cross_rate": 0.9, "test_suite_size": 5}
 files = {"stats_path": "stats", "tcs_path": "tcs", "images_path": "tc_images"}
 
 vehicle_env = {
@@ -16,6 +16,7 @@ robot_env = {
     "max_len": 15,  # max wall size
     "min_pos": 1,  # min wall position along X axis
     "max_pos": 38,  #  max wall position along X axis
+    "min_path_length": 150.0,
 }
 
 

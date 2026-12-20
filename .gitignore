@@ -135,3 +135,36 @@ dmypy.json
 *.png
 *.json
 logs.txt
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+logs.txt
+
+# Generated experiment results
+/results/robot/*
+!/results/robot/README.md
+
+/results/vehicle/*
+!/results/vehicle/README.md
+
+# AmbieGen generated output in project root
+/*_stats_*/
+/*_tcs_*/
+/*_tc_images_*/
+
+# OS files
+.DS_Store
+Thumbs.db
