@@ -57,8 +57,8 @@ class RobotMutation(Mutation):
                             duration_list = [
                                 i
                                 for i in range(
-                                    cf.robot_env["min_len"],
-                                    cf.robot_env["map_size"] - cf.robot_env["min_len"],
+                                    cf.robot_env["min_pos"],
+                                    cf.robot_env["max_pos"] + 1,
                                     1,
                                 )
                             ]
