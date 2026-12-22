@@ -57,9 +57,20 @@ python optimize.py --help
 
 ## Robot Case Study
 
+The project-owned robot case study compares Random Search, GA, and NSGA-II on
+short and long obstacle profiles. Its 60-run campaign and result interpretation
+are documented in [docs/robot/CASE_STUDY.md](docs/robot/CASE_STUDY.md).
+
+Evaluate and analyze the generated experiments:
+
 ```powershell
-python case_studies/robot/run_experiment.py --profile short --algorithm nsga2 --seed 42
+python case_studies/robot/evaluate_scenarios.py
+python case_studies/robot/analyze_results.py --population 30 --generations 30 --suite-size 10
 ```
+
+For the saved-scenario animation and reproduction commands, see
+[case_studies/robot/README.md](case_studies/robot/README.md). Campaign results
+remain in ignored `results/robot/` directories and are not committed.
 
 ## Vehicle Case Study
 
